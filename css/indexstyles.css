@@ -1,2 +1,16 @@
  /*Jeremy Molina  0888574  WEB110*/
-@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+ @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+ @font-face {
+  font-family: 'RyujinAttack';
+  src: url('../fonts/RyujinAttack.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+html {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to top, white, gray);
+}
