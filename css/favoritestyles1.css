@@ -1,0 +1,19 @@
+@font-face {
+  font-family: 'RyujinAttack';
+  src: url('../fonts/RyujinAttack.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+html {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+main {
+  
+  
+  padding: 2rem;
+}
