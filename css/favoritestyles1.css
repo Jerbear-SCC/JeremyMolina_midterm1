@@ -17,3 +17,11 @@ main {
   
   padding: 2rem;
 }
+h1 {
+  font-family: 'RyujinAttack', Arial, sans-serif;
+  font-size: 40px;
+  
+  color: rgb(38, 55, 102); /* RGB color */
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgb(38, 55, 102);
+}
